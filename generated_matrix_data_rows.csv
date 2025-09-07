@@ -1,0 +1,301 @@
+Matrix ID,Matrix Size,Start Point,End Point,Matrix Data,Path Taken,Sum Collected,Optimal Path,Number of Steps
+Matrix_3585,4x4,"(0, 0)","(3, 3)","[[7, 9, 2, 6], [8, 5, 2, 7], [9, 5, 10, 2], [2, 6, 4, 10]]",Down -> Right -> Down -> Right -> Down -> Down -> Right -> Right,27,Yes,8
+Matrix_5951,5x5,"(0, 0)",unknown,"[[10, 8, 10, 10, 3], [3, 8, 1, 7, 3], [7, 5, 2, 10, 2], [4, 7, 3, 2, 3], [7, 6, 9, 5, 5]]",Right -> Right -> Down -> Down -> Down -> Down -> Down -> Down -> Down -> Down,49,Yes,10
+Matrix_8618,5x5,"(0, 0)",unknown,"[[1, 6, 9, 6, 8], [2, 1, 9, 10, 8], [9, 2, 3, 6, 6], [4, 10, 2, 4, 9], [5, 9, 1, 1, 3]]",Right -> Right -> Right -> Down -> Down -> Right -> Down -> Down -> Down -> Right,43,Yes,10
+Matrix_7792,3x3,"(0, 0)","(2, 2)","[[8, 2, 9], [7, 5, 10], [8, 5, 10]]",Down -> Right -> Down -> Right -> Right -> Down,16,Yes,6
+Matrix_7530,3x3,"(0, 0)","(2, 2)","[[8, 2, 10], [8, 4, 6], [3, 2, 1]]",Down -> Right -> Right -> Right -> Right -> Down,23,No,6
+Matrix_4002,3x3,"(0, 0)","(2, 2)","[[1, 3, 6], [4, 5, 10], [10, 5, 3]]",Down -> Right -> Right -> Right -> Down -> Right,16,Yes,6
+Matrix_8751,3x3,"(0, 0)","(2, 2)","[[10, 3, 8], [6, 1, 1], [3, 8, 8]]",Right -> Down -> Right -> Right -> Down -> Down,17,No,6
+Matrix_5957,4x4,"(0, 0)","(3, 3)","[[10, 6, 4, 6], [6, 9, 9, 2], [4, 10, 7, 8], [10, 1, 6, 7]]",Right -> Down -> Down -> Down -> Down -> Right -> Right -> Down,27,No,8
+Matrix_2633,4x4,"(0, 0)","(3, 3)",unknown,Down -> Right -> Down -> Down -> Right -> Down -> Down -> Down,21,Yes,8
+Matrix_5113,5x5,"(0, 0)",unknown,"[[6, 9, 3, 3, 5], [7, 3, 6, 5, 4], [4, 3, 7, 9, 1], [9, 1, 7, 9, 6], [4, 3, 7, 3, 4]]",Right -> Down -> Right -> Right -> Down -> Right -> Right -> Down -> Down -> Right,29,Yes,10
+Matrix_8221,3x3,"(0, 0)","(2, 2)","[[10, 4, 10], [6, 2, 5], [4, 4, 1]]",Right -> Down -> Down -> Right -> Right -> Down,15,No,6
+Matrix_6158,4x4,"(0, 0)","(3, 3)","[[2, 3, 9, 7], [8, 1, 7, 5], [7, 5, 9, 5], [1, 3, 1, 4]]",Right -> Right -> Down -> Right -> Right -> Down -> Right -> Right,39,Yes,8
+Matrix_1999,4x4,"(0, 0)",unknown,"[[2, 1, 8, 1], [5, 8, 1, 8], [10, 1, 6, 8], [9, 8, 10, 10]]",Down -> Right -> Down -> Right -> Down -> Down -> Right -> Right,30,No,8
+Matrix_1861,3x3,"(0, 0)","(2, 2)","[[7, 7, 3], [8, 10, 8], [3, 4, 7]]",unknown,30,unknown,6
+Matrix_9895,4x4,"(0, 0)","(3, 3)","[[8, 7, 10, 10], [8, 1, 6, 6], [10, 6, 10, 6], [9, 10, 7, 1]]",Down -> Right -> Down -> Right -> Right -> Down -> Right -> Right,38,No,8
+Matrix_2651,3x3,"(0, 0)","(2, 2)","[[10, 4, 1], [10, 4, 3], [6, 2, 2]]",unknown,16,No,6
+Matrix_3563,3x3,"(0, 0)","(2, 2)","[[3, 9, 9], [1, 3, 4], [9, 7, 6]]",Right -> Right -> Right -> Right -> Right -> Down,19,Yes,6
+Matrix_8482,5x5,"(0, 0)",unknown,"[[7, 4, 3, 4, 10], [1, 7, 5, 9, 10], [5, 2, 9, 10, 1], [4, 8, 5, 9, 1], [1, 5, 3, 2, 1]]",Down -> Down -> Down -> Down -> Right -> Down -> Down -> Down -> Right -> Right,31,No,10
+Matrix_1950,3x3,"(0, 0)","(2, 2)","[[10, 4, 4], [6, 4, 1], [6, 1, 6]]",Right -> Right -> Down -> Down -> Right -> Right,27,Yes,6
+Matrix_2012,3x3,"(0, 0)","(2, 2)","[[8, 6, 4], [5, 5, 9], [2, 8, 5]]",Down -> Down -> Down -> Right -> Right -> Right,16,No,6
+Matrix_9104,4x4,"(0, 0)","(3, 3)","[[7, 1, 7, 2], [1, 2, 4, 4], [8, 1, 2, 3], [8, 10, 6, 9]]",Right -> Right -> Right -> Down -> Right -> Right -> Down -> Right,25,No,8
+Matrix_5424,4x4,"(0, 0)","(3, 3)","[[7, 10, 9, 6], [9, 10, 1, 1], [6, 4, 1, 1], [2, 2, 10, 5]]",Right -> Right -> Down -> Right -> Right -> Right -> Right -> Right,28,No,8
+Matrix_3615,5x5,"(0, 0)",unknown,"[[1, 3, 6, 3, 4], [5, 4, 7, 9, 6], [7, 5, 7, 8, 1], [10, 10, 10, 4, 8], [1, 1, 6, 9, 5]]",Right -> Right -> unknown -> Right -> Right,33,No,50
+Matrix_6726,4x4,"(0, 0)","(3, 3)","[[8, 3, 3, 2], [4, 9, 2, 5], [2, 5, 9, 8], [6, 6, 4, 4]]",Down -> Down -> Right -> Down -> Right -> Right -> Right -> Right,31,Yes,8
+Matrix_3454,5x5,"(0, 0)",unknown,"[[10, 3, 5, 4, 9], [9, 4, 6, 1, 1], [4, 1, 1, 1, 10], [6, 9, 10, 5, 3], [9, 7, 10, 1, 9]]",Right -> Down -> Right -> Right -> Right -> Down -> Down -> Right -> Down -> Down,35,No,10
+Matrix_7225,3x3,"(0, 0)","(2, 2)","[[9, 8, 5], [1, 5, 5], [1, 8, 1]]",Down -> Down -> Down -> Down -> Down -> Right,20,No,6
+Matrix_9046,4x4,"(0, 0)","(3, 3)","[[1, 1, 1, 8], [4, 3, 5, 2], [9, 8, 3, 5], [6, 1, 2, 5]]",Down -> Right -> Right -> Down -> Down -> Down -> Right -> Right,33,Yes,8
+Matrix_8682,4x4,"(0, 0)","(3, 3)","[[3, 9, 6, 3], [5, 1, 5, 10], [1, 9, 9, 5], [6, 7, 9, 1]]",Right -> Down -> Right -> Down -> Down -> Right -> Down -> Down,22,Yes,8
+Matrix_9779,3x3,"(0, 0)",unknown,"[[5, 9, 7], [8, 8, 1], [7, 6, 1]]",Right -> Down -> Right -> Right -> Down -> Down,30,No,6
+Matrix_4741,4x4,"(0, 0)","(3, 3)","[[7, 2, 1, 6], [3, 10, 8, 2], [10, 8, 7, 2], [7, 5, 7, 5]]",Right -> unknown -> Down,0,Yes,8
+Matrix_3831,5x5,"(0, 0)",unknown,"[[2, 6, 2, 6, 10], [3, 2, 1, 4, 2], [9, 2, 5, 6, 5], [9, 6, 3, 7, 1], [2, 1, 7, 2, 6]]",Right -> Right -> Right -> Right -> Right -> Down -> Right -> Right -> Right -> Right,32,No,10
+Matrix_5050,4x4,"(0, 0)","(3, 3)","[[6, 5, 8, 1], [4, 8, 4, 6], [9, 5, 7, 2], [7, 7, 3, 9]]",Down -> Right -> Down -> Down -> Right -> Down -> Down -> Right,39,No,8
+Matrix_3552,3x3,"(0, 0)","(2, 2)","[[5, 4, 10], [1, 5, 9], [9, 9, 5]]",Down -> Down -> Down -> Right -> Right -> Down,24,No,6
+Matrix_8959,4x4,"(0, 0)","(3, 3)","[[7, 6, 4, 6], [10, 4, 7, 2], [7, 10, 7, 7], [10, 2, 8, 1]]",Right -> Down -> Right -> Right -> Right -> Down -> Right -> Down,0.0 ,Yes,8
+Matrix_8422,4x4,"(0, 0)","(3, 3)","[[9, 6, 10, 8], [5, 7, 8, 5], [8, 2, 2, 4], [9, 4, 6, 4]]",Right -> Right -> Right -> Down -> Right -> Down -> Down -> Down,24,No,8
+Matrix_8659,4x4,"(0, 0)","(3, 3)","[[10, 1, 6, 1], [8, 8, 9, 7], [6, 4, 8, 3], [9, 9, 4, 9]]",Down -> Right -> Right -> Down -> Right -> Down -> Right -> Right,28,No,8
+Matrix_1079,5x5,"(0, 0)",unknown,"[[1, 3, 9, 9, 9], [2, 2, 6, 4, 9], [2, 4, 7, 1, 2], [7, 3, 10, 8, 4], [2, 8, 10, 8, 7]]",Down -> Down -> Down -> Right -> Down -> Down -> Right -> Down -> Down -> Down,30,unknown,unknown
+Matrix_1143,3x3,"(0, 0)","(2, 2)",unknown,Down -> Down -> Down -> Right -> Down -> Down,17,No,6
+Matrix_2714,4x4,"(0, 0)","(3, 3)","[[3, 1, 4, 3], [10, 9, 9, 6], [6, 5, 3, 1], [1, 7, 6, 3]]",Down -> Right -> Down -> Down -> Down -> Down -> Down -> Down,36,Yes,8
+Matrix_7747,4x4,"(0, 0)","(3, 3)","[[2, 7, 5, 3], [3, 6, 7, 3], [1, 5, 6, 8], [1, 1, 10, 6]]",Right -> Down -> Right -> Down -> Right -> Down -> Right -> Right,38,No,8
+Matrix_7352,unknown,"(0, 0)",unknown,"[[4, 10, 10, 6, 4], [4, 10, 10, 7, 2], [4, 2, 7, 5, 10], [8, 7, 3, 8, 3], [9, 5, 10, 5, 10]]",Right -> Down -> Down -> Right -> Down -> Down -> Right -> Down -> Down -> Down,32,No,10
+Matrix_7146,3x3,"(0, 0)","(2, 2)","[[4, 4, 9], [7, 7, 8], [6, 5, 9]]",Right -> Right -> Down -> Right -> Down -> Down,30,Yes,6
+Matrix_4943,5x5,"(0, 0)",unknown,"[[10, 9, 7, 2, 5], [1, 1, 10, 5, 1], [8, 7, 2, 2, 4], [6, 5, 6, 2, 4], [8, 1, 8, 5, 3]]",Down -> Right -> Down -> Down -> Down -> Right -> Right -> Down -> Down -> Right,27,No,10
+Matrix_7989,4x4,"(0, 0)","(3, 3)","[[10, 8, 2, 7], [9, 2, 5, 6], [9, 7, 2, 5], [9, 3, 3, 5]]",Right -> Right -> Right -> Down -> Down -> Right -> Down -> Right,39,Yes,8
+Matrix_8241,3x3,"(0, 0)","(2, 2)","[[5, 2, 8], [5, 9, 2], [8, 10, 10]]",Right -> Right -> Right -> Right -> Down -> Down,0.0 ,Yes,6
+Matrix_9699,4x4,"(0, 0)","(3, 3)","[[9, 1, 1, 7], [2, 9, 1, 4], [7, 9, 10, 8], [1, 3, 6, 4]]",Down -> Right -> Down -> Right -> Down -> Right -> Right -> Right,39,No,8
+Matrix_6298,5x5,"(0, 0)",unknown,"[[6, 5, 10, 3, 10], [8, 6, 10, 2, 8], [8, 2, 10, 4, 4], [9, 9, 6, 1, 9], [6, 3, 8, 5, 8]]",Down -> Right -> Down -> Down -> Right -> Right -> Right -> Down -> Right -> Down,45,No,10
+Matrix_7583,4x4,"(0, 0)","(3, 3)","[[1, 8, 9, 2], [1, 6, 8, 8], [7, 8, 2, 9], [1, 6, 5, 3]]",Right -> Right -> Right -> Right -> Right -> Right -> Right -> Down,37,Yes,8
+Matrix_2117,5x5,"(0, 0)",unknown,"[[6, 8, 2, 6, 5], [8, 4, 8, 2, 7], [2, 2, 3, 5, 1], [2, 8, 6, 4, 5], [9, 4, 3, 8, 5]]",Right -> Down -> Right -> Right -> Right -> Down -> Down -> Down -> Right -> Right,36,No,10
+Matrix_8393,5x5,"(0, 0)",unknown,"[[5, 1, 8, 1, 10], [10, 10, 1, 7, 2], [8, 10, 6, 6, 7], [3, 8, 8, 7, 9], [8, 10, 10, 1, 4]]",Right -> Down -> Down -> Right -> Down -> Down -> Right -> Right -> Right -> Down,40,Yes,10
+Matrix_7244,3x3,"(0, 0)","(2, 2)","[[8, 6, 3], [2, 1, 4], [7, 7, 6]]",Right -> Right -> Down -> Right -> Right -> Right,0.0 ,No,6
+Matrix_1752,3x3,"(0, 0)","(2, 2)","[[2, 6, 5], [8, 4, 9], [7, 6, 7]]",Right -> Right -> Down -> Down -> Down -> Down,23,No,6
+Matrix_4751,4x4,"(0, 0)","(3, 3)","[[4, 10, 8, 8], [8, 7, 10, 3], [8, 1, 1, 4], [5, 8, 1, 8]]",Down -> Right -> Right -> Down -> Right -> Right -> Down -> Right,36,No,8
+Matrix_4464,3x3,"(0, 0)","(2, 2)","[[7, 4, 6], [3, 7, 2], [1, 9, 10]]",Down -> Right -> Right -> Right -> Right -> Down,20,Yes,6
+Matrix_5868,4x4,"(0, 0)","(3, 3)","[[8, 9, 4, 8], [5, 8, 1, 3], [7, 2, 5, 6], [5, 6, 1, 8]]",Down -> Down -> Right -> Down -> Down -> Down -> Down -> Down,30,Yes,8
+Matrix_1202,3x3,"(0, 0)","(2, 2)","[[9, 6, 4], [1, 2, 6], [3, 6, 2]]",Down -> Down -> Right -> Right -> Down -> Right,29,No,6
+Matrix_4746,3x3,"(0, 0)","(2, 2)","[[4, 2, 9], [10, 1, 9], [1, 9, 10]]",Down -> Right -> Right -> Down -> Down -> Down,27,Yes,6
+Matrix_5455,4x4,"(0, 0)","(3, 3)","[[1, 2, 3, 4], [8, 6, 4, 2], [10, 5, 3, 7], [9, 10, 7, 9]]",Down -> Down -> Right -> Right -> Down -> Right -> Down -> Down,24,Yes,8
+Matrix_8639,5x5,"(0, 0)",unknown,unknown,Right -> Right -> Right -> Down -> Right -> Right -> Down -> Down -> Down -> Right,33,No,10
+Matrix_7669,4x4,"(0, 0)","(3, 3)","[[3, 4, 10, 4], [2, 5, 8, 4], [2, 2, 8, 4], [3, 7, 7, 8]]",Right -> Down -> Down -> Right -> Down -> Right -> Right -> Right,33,unknown,8
+Matrix_9967,4x4,"(0, 0)","(3, 3)","[[3, 8, 2, 4], [5, 3, 3, 8], [3, 8, 8, 7], [6, 4, 7, 10]]",Right -> Down -> Down -> Down -> Down -> Down -> Right -> Right,25,Yes,8
+Matrix_9870,4x4,"(0, 0)","(3, 3)","[[10, 2, 8, 2], [7, 6, 9, 7], [1, 8, 9, 8], [10, 4, 2, 3]]",Down -> Down -> Down -> Down -> Right -> Down -> Down -> Right,25,Yes,8
+Matrix_8634,3x3,"(0, 0)","(2, 2)","[[6, 7, 4], [10, 8, 2], [1, 6, 1]]",Right -> Right -> Down -> Right -> Down -> Down,24,No,6
+Matrix_3777,4x4,"(0, 0)","(3, 3)","[[3, 10, 7, 5], [9, 4, 4, 9], [10, 5, 10, 9], [1, 5, 4, 9]]",Down -> Right -> Down -> Down -> Down -> Down -> Down -> Right,25,No,8
+Matrix_3899,4x4,"(0, 0)","(3, 3)","[[7, 8, 6, 6], [9, 8, 4, 9], [8, 9, 3, 4], [6, 9, 3, 1]]",Right -> Right -> Down -> Right -> Right -> Down -> Right -> Right,40,Yes,8
+Matrix_5962,5x5,"(0, 0)",unknown,"[[10, 5, 7, 1, 2], [6, 9, 9, 3, 10], [1, 9, 8, 5, 9], [5, 9, 5, 2, 9], [9, 8, 4, 2, 9]]",Down -> Down -> Down -> Right -> Right -> Right -> Down -> Down -> Right -> Down,43,Yes,10
+Matrix_6794,3x3,"(0, 0)","(2, 2)","[[9, 6, 10], [10, 9, 2], [9, 8, 4]]",Down -> Down -> Down -> Down -> Right -> Right,23,Yes,6
+Matrix_6595,5x5,"(0, 0)",unknown,"[[2, 3, 6, 7, 3], [1, 7, 3, 4, 6], [3, 7, 3, 4, 2], [1, 5, 6, 9, 8], [2, 4, 9, 2, 1]]",Right -> Right -> Down -> Right -> Down -> Down -> Right -> Right -> Right -> Right,49,No,10
+Matrix_7370,4x4,"(0, 0)","(3, 3)","[[7, 9, 4, 6], [9, 5, 10, 6], [1, 8, 10, 10], [8, 1, 1, 5]]",Right -> Right -> Right -> Right -> Right -> Right -> Right -> Right,34,Yes,8
+Matrix_5465,3x3,"(0, 0)","(2, 2)","[[3, 4, 8], [10, 4, 9], [6, 3, 5]]",Down -> Down -> Down -> Down -> Down -> Right,23,No,6
+Matrix_9286,5x5,"(0, 0)",unknown,"[[10, 8, 9, 8, 6], [3, 1, 9, 8, 5], [9, 1, 9, 10, 6], [7, 9, 10, 5, 3], [9, 3, 6, 6, 9]]",Down -> Down -> Down -> Down -> Right -> Right -> Right -> Down -> Right -> Right,38,Yes,10
+Matrix_8893,4x4,"(0, 0)","(3, 3)","[[7, 6, 9, 1], [9, 4, 2, 2], [7, 2, 6, 1], [4, 9, 3, 6]]",Right -> Right -> Right -> Down -> Right -> Down -> Right -> Down,40,No,8
+Matrix_9143,3x3,"(0, 0)","(2, 2)","[[4, 2, 9], [4, 7, 5], [1, 2, 2]]",Right -> Right -> Right -> Right -> Right -> Right,16,Yes,6
+Matrix_1603,5x5,"(0, 0)",unknown,"[[2, 5, 6, 4, 4], [9, 7, 8, 9, 6], [9, 4, 9, 1, 4], [1, 6, 7, 6, 10], [8, 8, 4, 8, 4]]",Down -> Right -> Down -> Down -> Down -> Right -> Down -> Down -> Down -> Down,0,No,10
+Matrix_5251,5x5,"(0, 0)",unknown,"[[3, 5, 8, 4, 6], [3, 1, 9, 5, 2], [10, 6, 6, 8, 4], [4, 5, 9, 7, 10], [3, 5, 9, 9, 6]]",Down -> Down -> Right -> Right -> Down -> Down -> Right -> Down -> Down -> Right,39,Yes,10
+Matrix_9135,4x4,"(0, 0)","(3, 3)","[[9, 10, 6, 9], [6, 10, 1, 2], [7, 7, 6, 9], [3, 2, 8, 9]]",Right -> Down -> Down -> Right -> Right -> Right -> Right -> Down,29,No,8
+Matrix_3397,3x3,"(0, 0)","(2, 2)","[[10, 8, 9], [4, 6, 6], [1, 9, 7]]",Down -> Down -> Right -> Down -> Down -> Right,21,No,6
+Matrix_4365,3x3,"(0, 0)","(2, 2)","[[4, 9, 1], [7, 8, 9], [5, 1, 3]]",Right -> Right -> Down -> Down -> Down -> Down,20,No,6
+Matrix_1118,4x4,"(0, 0)","(3, 3)","[[4, 3, 2, 6], [5, 9, 9, 5], [9, 3, 1, 8], [4, 1, 5, 9]]",Right -> Right -> Down -> Right -> Down -> Right -> Down -> Right,35,Yes,8
+Matrix_4222,3x3,"(0, 0)","(2, 2)","[[9, 4, 10], [4, 6, 10], [6, 2, 9]]",Right -> Right -> Down -> Right -> Down -> Right,21,No,6
+Matrix_7576,4x4,"(0, 0)","(3, 3)","[[9, 7, 6, 10], [10, 7, 1, 2], [3, 3, 2, 7], [5, 1, 1, 3]]",unknown -> Right -> Right,37,No,8
+Matrix_8935,5x5,"(0, 0)",unknown,"[[7, 3, 10, 6, 3], [2, 3, 5, 10, 7], [10, 2, 5, 9, 4], [10, 2, 9, 2, 2], [9, 2, 2, 5, 8]]",unknown -> Right -> Right -> Right -> Right,39,No,10
+Matrix_1420,4x4,"(0, 0)","(3, 3)","[[9, 2, 4, 5], [1, 10, 1, 10], [5, 1, 3, 6], [1, 1, 4, 6]]",Down -> Down -> unknown,33,Yes,8
+Matrix_6071,5x5,"(0, 0)",unknown,"[[7, 6, 1, 1, 2], [2, 7, 8, 4, 2], [10, 8, 9, 6, 3], [3, 8, 9, 9, 8], [5, 3, 3, 6, 10]]",Right -> Right -> Right -> Down -> Right -> Down -> Down -> Down -> Down -> Right,49,No,10
+Matrix_9972,5x5,"(0, 0)",unknown,"[[4, 5, 2, 6, 3], [4, 7, 4, 7, 7], [9, 6, 5, 4, 7], [10, 7, 4, 4, 5], [5, 7, 9, 5, 10]]",Right -> Down -> Down -> Down -> Down -> Down -> Down -> Down -> Down -> Right,47,Yes,10
+Matrix_4452,3x3,"(0, 0)","(2, 2)","[[2, 3, 5], [9, 7, 7], [3, 1, 5]]",Down -> Down -> Right -> Down -> Right -> Right,27,No,6
+Matrix_2602,3x3,"(0, 0)","(2, 2)","[[7, 8, 5], [2, 3, 2], [10, 3, 1]]",Down -> Down -> Right -> Down -> Right -> Right,22,Yes,6
+Matrix_9001,4x4,"(0, 0)","(3, 3)","[[8, 7, 5, 6], [6, 8, 6, 10], [9, 7, 1, 4], [4, 9, 9, 8]]",Down -> Down -> Down -> Down -> Down -> Right -> Down -> Right,37,Yes,8
+Matrix_7388,3x3,"(0, 0)","(2, 2)","[[3, 6, 9], [7, 8, 6], [4, 8, 8]]",Down -> Down -> Down -> Right -> Down -> Right,17,No,6
+Matrix_7241,5x5,"(0, 0)",unknown,"[[4, 9, 6, 8, 1], [4, 5, 8, 7, 3], [1, 9, 8, 4, 9], [1, 6, 6, 6, 3], [8, 9, 5, 4, 3]]",Down -> Right -> Right -> Right -> Right -> Down -> Right -> Right -> Right -> Down,44,Yes,10
+Matrix_8762,4x4,"(0, 0)","(3, 3)","[[7, 2, 5, 2], [4, 8, 3, 3], [5, 1, 1, 8], [7, 2, 6, 1]]",Right -> Right -> Right -> Down -> Down -> Down -> Down -> Right,33,Yes,8
+Matrix_2692,3x3,"(0, 0)","(2, 2)","[[5, 2, 8], [3, 6, 10], [7, 6, 2]]",Down -> Right -> Right -> Down -> Right -> Right,17,No,6
+Matrix_2450,4x4,"(0, 0)","(3, 3)","[[7, 7, 6, 3], [9, 4, 8, 2], [7, 10, 6, 1], [8, 5, 2, 10]]",Down -> Down -> Down -> Down -> Right -> Right -> Down -> Right,23,Yes,8
+Matrix_1677,5x5,"(0, 0)",unknown,"[[7, 10, 9, 3, 7], [9, 5, 5, 5, 3], [4, 5, 5, 8, 10], [1, 5, 2, 10, 9], [9, 8, 4, 9, 2]]",Right -> Down -> Down -> Right -> Right -> Right -> Right -> Right -> Right -> Right,38,No,10
+Matrix_2359,5x5,"(0, 0)",unknown,"[[4, 7, 1, 6, 4], [6, 4, 2, 5, 6], [4, 4, 1, 3, 7], [6, 3, 8, 3, 2], [3, 8, 1, 10, 1]]",Down -> Down -> Down -> Right -> Down -> Right -> Right -> Right -> Right -> Right,42,No,10
+Matrix_6961,4x4,"(0, 0)","(3, 3)","[[9, 2, 9, 10], [4, 9, 1, 4], [6, 7, 6, 10], [9, 9, 2, 4]]",Right -> Right -> Right -> Right -> Down -> Down -> Down -> Down,22,Yes,8
+Matrix_5872,4x4,"(0, 0)","(3, 3)","[[8, 3, 2, 1], [10, 8, 2, 5], [9, 6, 4, 2], [5, 6, 10, 6]]",Down -> Right -> Right -> Right -> Down -> Down -> Down -> Down,40,Yes,8
+Matrix_2757,5x5,"(0, 0)",unknown,"[[10, 2, 3, 2, 2], [9, 1, 1, 4, 1], [10, 8, 9, 2, 8], [9, 1, 9, 8, 6], [1, 5, 7, 9, 6]]",Down -> Down -> Right -> Right -> Down -> Right -> Down -> Right -> Right -> Down,34,Yes,10
+Matrix_9339,4x4,"(0, 0)","(3, 3)","[[6, 1, 4, 5], [4, 1, 2, 10], [2, 4, 8, 1], [4, 8, 5, 1]]",Down -> Down -> Down -> Down -> Down -> Down -> Right -> Down,36,No,8
+Matrix_7133,4x4,"(0, 0)","(3, 3)","[[7, 6, 7, 2], [7, 8, 2, 10], [10, 2, 7, 8], [4, 6, 8, 5]]",Right -> Down -> Down -> Down -> Down -> Down -> Right -> Right,25,Yes,8
+Matrix_2770,5x5,"(0, 0)",unknown,"[[2, 4, 4, 3, 4], [4, 6, 2, 10, 9], [7, 2, 7, 7, 5], [2, 8, 6, 2, 7], [4, 9, 7, 3, 9]]",Down -> Down -> Right -> Down -> Down -> Down -> Down -> Down -> Right -> Right,36,No,0
+Matrix_6279,3x3,"(0, 0)","(2, 2)","[[1, 5, 6], [6, 9, 1], [5, 7, 1]]",Down -> Right -> Right -> Right -> Right -> Down,20,No,6
+Matrix_3888,4x4,"(0, 0)","(3, 3)","[[1, 1, 1, 5], [7, 9, 5, 1], [10, 2, 7, 6], [10, 8, 1, 9]]",Right -> Right -> Right -> Right -> Down -> Right -> Right -> Right,39,No,8
+Matrix_9780,4x4,"(0, 0)","(3, 3)","[[10, 1, 7, 6], [3, 2, 6, 9], [6, 8, 7, 6], [8, 7, 6, 8]]",Down -> Down -> Down -> Right -> Right -> Right -> Down -> Right,22,No,8
+Matrix_8316,3x3,"(0, 0)","(2, 2)","[[6, 9, 6], [7, 7, 5], [8, 9, 6]]",Down -> Right -> Down -> Down -> Down -> Down,19,Yes,6
+Matrix_7944,4x4,"(0, 0)","(3, 3)","[[7, 5, 8, 2], [9, 9, 7, 5], [1, 1, 6, 5], [8, 7, 9, 2]]",Down -> Right -> Right -> Down -> Down -> Right -> Down -> Right,30,No,8
+Matrix_1842,4x4,"(0, 0)","(3, 3)","[[8, 5, 1, 1], [3, 6, 1, 5], [9, 9, 3, 7], [7, 6, 7, 3]]",Right -> Right -> Down -> Right -> Right -> Down -> Right -> Right,23,Yes,8
+Matrix_1488,4x4,"(0, 0)","(3, 3)","[[6, 10, 5, 2], [2, 4, 9, 5], [6, 6, 6, 10], [8, 4, 2, 5]]",Right -> Down -> Down -> Right -> Down -> Down -> Down -> Right,27,No,8
+Matrix_6411,4x4,"(0, 0)","(3, 3)","[[9, 6, 3, 9], [9, 1, 8, 5], [4, 3, 1, 6], [9, 5, 5, 10]]",Down -> Right -> Down -> Down -> Right -> Down -> Down -> Right,38,Yes,8
+Matrix_9251,4x4,"(0, 0)","(3, 3)","[[8, 8, 7, 7], [7, 9, 7, 7], [4, 8, 7, 5], [6, 2, 2, 1]]",Right -> Down -> Right -> Right -> Right -> Down -> Right -> Right,40,No,8
+Matrix_4061,4x4,"(0, 0)","(3, 3)","[[3, 9, 3, 2], [1, 7, 3, 6], [5, 6, 10, 1], [7, 10, 4, 4]]",Right -> Right -> Down -> Down -> Down -> Down -> Right -> Right,25,No,8
+Matrix_1381,3x3,"(0, 0)","(2, 2)","[[5, 10, 1], [9, 2, 9], [4, 4, 7]]",Down -> Down -> Right -> Right -> Right -> Down,19,Yes,6
+Matrix_7863,5x5,"(0, 0)",unknown,"[[6, 1, 4, 6, 9], [10, 9, 10, 10, 6], [10, 5, 7, 9, 10], [5, 3, 10, 4, 3], [2, 4, 1, 2, 7]]",Down -> unknown -> Right -> Down -> Right,47,Yes,10
+Matrix_5360,5x5,"(0, 0)",unknown,"[[1, 8, 5, 7, 1], [1, 6, 6, 8, 4], [2, 3, 3, 1, 5], [9, 10, 1, 9, 7], [7, 5, 3, 3, 10]]",Right -> Right -> Down -> Down -> Down -> Down -> Right -> Right -> Right -> Down,49,Yes,10
+Matrix_5208,4x4,"(0, 0)","(3, 3)","[[3, 10, 6, 6], [6, 6, 3, 10], [7, 2, 1, 9], [6, 6, 4, 6]]",Right -> Down -> Right -> Right -> Down -> Down -> Down -> Down,36,No,8
+Matrix_4732,4x4,"(0, 0)","(3, 3)","[[3, 6, 4, 10], [10, 7, 1, 2], [1, 3, 1, 5], [1, 6, 4, 7]]",Right -> Right -> Right -> Right -> Right -> Down -> Right -> Right,32,Yes,8
+Matrix_6443,4x4,"(0, 0)","(3, 3)","[[9, 5, 2, 8], [2, 5, 9, 7], [10, 8, 9, 4], [10, 1, 1, 7]]",Right -> Right -> Right -> Right -> Down -> Down -> Down -> Down,34,Yes,8
+Matrix_1822,5x5,"(0, 0)",unknown,"[[10, 10, 10, 9, 6], [7, 4, 3, 2, 2], [6, 7, 5, 9, 5], [7, 3, 10, 7, 4], [2, 10, 1, 10, 9]]",Right -> Right -> Right -> Right -> Down -> Down -> Right -> Right -> Down -> Down,34,No,10
+Matrix_9466,5x5,"(0, 0)",unknown,"[[7, 1, 5, 9, 9], [2, 3, 3, 1, 5], [8, 3, 8, 10, 1], [10, 6, 3, 6, 3], [2, 6, 7, 7, 9]]",Right -> Down -> Right -> Right -> Right -> Right -> Right -> Right -> Down -> Down,45,Yes,10
+Matrix_5584,4x4,"(0, 0)","(3, 3)","[[9, 6, 3, 1], [7, 6, 9, 6], [5, 4, 4, 1], [4, 9, 7, 7]]",Down -> Down -> Right -> Right -> Right -> Down -> Right -> Down,35,Yes,8
+Matrix_9669,5x5,"(0, 0)",unknown,"[[2, 2, 2, 4, 10], [9, 4, 1, 3, 5], [4, 4, 7, 3, 9], [8, 2, 8, 8, 9], [8, 8, 1, 3, 1]]",Right -> Down -> Right -> unknown -> Down,44,No,10
+Matrix_3742,3x3,"(0, 0)","(2, 2)","[[10, 3, 10], [4, 4, 9], [1, 5, 9]]",Right -> Right -> Right -> Down -> Down -> Down,17,Yes,6
+Matrix_5654,3x3,"(0, 0)","(2, 2)","[[9, 10, 4], [5, 9, 4], [4, 2, 3]]",Right -> Right -> Right -> Down -> Right -> Down,22,Yes,6
+Matrix_7945,3x3,"(0, 0)","(2, 2)","[[9, 3, 3], [2, 9, 4], [10, 4, 9]]",Right -> Down -> Down -> Down -> Right -> Right,22,Yes,6
+Matrix_8494,3x3,"(0, 0)","(2, 2)","[[3, 9, 2], [5, 7, 2], [4, 9, 3]]",Down -> Right -> Right -> Down -> Right -> Right,27,No,6
+Matrix_6998,4x4,"(0, 0)","(3, 3)","[[3, 8, 10, 5], [8, 2, 1, 8], [4, 9, 1, 3], [1, 3, 6, 2]]",Down -> Right -> Right -> Right -> Down -> Down -> Right -> Right,31,No,8
+Matrix_5426,5x5,"(0, 0)",unknown,"[[7, 2, 10, 5, 10], [3, 2, 1, 2, 9], [3, 9, 6, 9, 4], [8, 4, 10, 1, 7], [8, 5, 7, 5, 8]]",Down -> Down -> Right -> Right -> Down -> Down -> Right -> Down -> Down -> Down,35,No,1
+Matrix_7164,3x3,"(0, 0)","(2, 2)","[[2, 9, 2], [7, 8, 7], [6, 9, 6]]",Right -> Right -> Down -> Right -> Right -> Right,24,Yes,6
+Matrix_9795,5x5,"(0, 0)",unknown,"[[9, 6, 4, 4, 5], [2, 6, 3, 4, 8], [5, 4, 5, 7, 10], [9, 8, 2, 10, 3], [9, 1, 6, 7, 1]]",Right -> Down -> Down -> Down -> Down -> Right -> Right -> Right -> Down -> Down,48,Yes,10
+Matrix_6928,3x3,"(0, 0)","(2, 2)","[[5, 10, 9], [9, 10, 6], [6, 5, 6]]",Right -> Down -> Down -> Right -> Down -> Down,30,No,6
+Matrix_9715,4x4,"(0, 0)","(3, 3)","[[2, 5, 3, 2], [8, 9, 5, 1], [5, 8, 6, 8], [6, 4, 3, 7]]",Right -> Down -> Down -> Right -> Right -> Right -> Down -> Right,25,Yes,8
+Matrix_4397,3x3,"(0, 0)","(2, 2)","[[5, 10, 7], [5, 2, 7], [6, 10, 10]]",Right -> Right -> Down -> Down -> Down -> Right,25,Yes,6
+Matrix_6084,5x5,"(0, 0)",unknown,"[[1, 2, 7, 1, 3], [3, 6, 2, 5, 1], [3, 4, 6, 7, 9], [4, 2, 4, 5, 8], [9, 1, 3, 8, 6]]",Right -> Down -> Down -> unknown -> Right,31,Yes,10
+Matrix_8377,5x5,"(0, 0)",unknown,"[[8, 1, 3, 5, 9], [4, 5, 1, 4, 5], [8, 4, 2, 8, 5], [1, 2, 5, 9, 10], [5, 2, 6, 1, 3]]",Down -> unknown -> Right -> Right -> Down,25,Yes,10
+Matrix_5076,3x3,"(0, 0)","(2, 2)","[[3, 10, 3], [6, 10, 1], [8, 6, 8]]",Down -> Right -> Right -> Right -> Right -> Down,0,Yes,6
+Matrix_7484,4x4,"(0, 0)","(3, 3)","[[6, 1, 10, 6], [9, 2, 8, 1], [3, 5, 9, 6], [5, 3, 8, 1]]",Right -> Down -> Right -> Down -> Right -> Right -> Right -> Down,28,No,8
+Matrix_5348,4x4,"(0, 0)","(3, 3)","[[10, 1, 1, 6], [5, 1, 10, 9], [7, 7, 1, 4], [7, 7, 10, 3]]",Right -> Down -> Right -> Right -> Down -> Right -> Right -> Down,38,Yes,8
+Matrix_7073,3x3,"(0, 0)","(2, 2)","[[2, 7, 2], [9, 10, 3], [7, 1, 8]]",Right -> Down -> Down -> Right -> Right -> Right,15,Yes,6
+Matrix_6342,4x4,"(0, 0)","(3, 3)","[[7, 10, 6, 10], [6, 1, 10, 8], [8, 2, 3, 10], [8, 2, 3, 4]]",Right -> Down -> Down -> Down -> Right -> Down -> Down -> Down,32,No,8
+Matrix_8460,4x4,"(0, 0)","(3, 3)","[[1, 7, 7, 4], [7, 8, 7, 3], [5, 7, 2, 7], [3, 6, 6, 10]]",Down -> Right -> Down -> Right -> Right -> Right -> Down -> Down,32,Yes,8
+Matrix_4761,5x5,"(0, 0)",unknown,"[[3, 3, 5, 6, 7], [7, 5, 10, 5, 6], [10, 7, 10, 6, 10], [9, 3, 6, 4, 2], [10, 1, 10, 6, 5]]",Right -> Right -> Right -> Right -> Right -> Right -> Down -> Right -> Right -> Right,0,No,10
+Matrix_4990,3x3,"(0, 0)","(2, 2)","[[3, 4, 4], [5, 3, 9], [7, 8, 1]]",Down -> Right -> Right -> Down -> Down -> Right,27,No,6
+Matrix_9220,5x5,"(0, 0)",unknown,"[[2, 8, 5, 8, 9], [8, 8, 9, 8, 5], [3, 5, 10, 6, 6], [5, 5, 1, 10, 8], [5, 9, 7, 2, 10]]",Right -> Down -> Right -> Down -> Right -> Right -> Right -> Down -> Down -> Down,33,Yes,10
+Matrix_7517,4x4,"(0, 0)","(3, 3)","[[10, 2, 3, 2], [7, 6, 5, 1], [5, 6, 8, 8], [4, 2, 8, 8]]",Down -> Right -> Down -> Down -> Down -> Down -> Right -> Down,33,No,8
+Matrix_1967,3x3,"(0, 0)","(2, 2)","[[4, 6, 1], [2, 8, 8], [9, 1, 9]]",Right -> Right -> Down -> Down -> Right -> Down,22,No,6
+Matrix_5578,4x4,"(0, 0)","(3, 3)","[[1, 10, 7, 2], [6, 10, 9, 10], [7, 5, 8, 2], [6, 7, 10, 4]]",Right -> Right -> Down -> Down -> Down -> Right -> Down -> Down,34,unknown,0
+Matrix_1882,4x4,"(0, 0)","(3, 3)","[[6, 5, 3, 4], [4, 3, 1, 3], [5, 5, 6, 4], [1, 10, 9, 10]]",Right -> Down -> Right -> Down -> Right -> Down -> Right -> Down,29,No,8
+Matrix_3095,3x3,"(0, 0)","(2, 2)","[[10, 6, 1], [3, 4, 3], [5, 4, 2]]",Right -> Right -> Right -> Down -> Down -> Down,20,No,6
+Matrix_1066,3x3,"(0, 0)","(2, 2)","[[1, 7, 10], [1, 3, 4], [1, 10, 7]]",Down -> Down -> Down -> Right -> Right -> Down,27,Yes,6
+Matrix_9290,5x5,"(0, 0)",unknown,"[[5, 9, 7, 9, 1], [10, 10, 9, 10, 2], [7, 9, 1, 3, 5], [3, 3, 10, 8, 3], [1, 4, 3, 4, 3]]",Right -> Right -> Down -> Right -> Down -> Down -> Down -> Right -> Right -> Right,28,No,10
+Matrix_6747,5x5,"(0, 0)",unknown,"[[4, 7, 10, 1, 10], [4, 8, 2, 3, 2], [7, 2, 6, 7, 6], [4, 1, 2, 8, 10], [7, 1, 5, 7, 10]]",Down -> Down -> Down -> Down -> unknown,25,No,10
+Matrix_2662,5x5,"(0, 0)",unknown,"[[3, 8, 10, 10, 1], [2, 3, 3, 6, 9], [9, 3, 9, 4, 2], [6, 5, 3, 10, 6], [1, 6, 8, 5, 6]]",Right -> Right -> Down -> Down -> Right -> Right -> Right -> Down -> Right -> Down,43,Yes,10
+Matrix_6660,5x5,"(0, 0)",unknown,"[[7, 2, 8, 1, 10], [10, 10, 4, 5, 2], [4, 6, 5, 2, 2], [1, 2, 5, 1, 1], [8, 6, 6, 9, 1]]",Down -> Right -> Down -> Down -> Down -> Right -> Down -> Down -> Right -> Down,42,No,10
+Matrix_5915,3x3,"(0, 0)","(2, 2)","[[8, 8, 6], [7, 8, 6], [8, 4, 5]]",Down -> Right -> Right -> Down -> Right -> Right,29,Yes,6
+Matrix_4522,4x4,"(0, 0)","(3, 3)","[[4, 3, 5, 6], [5, 9, 4, 5], [10, 1, 10, 2], [7, 8, 4, 9]]",Right -> Down -> Down -> Down -> Right -> Right -> Down -> Right,23,Yes,8
+Matrix_5122,3x3,"(0, 0)","(2, 2)","[[2, 6, 9], [5, 3, 1], [7, 6, 6]]",Down -> Right -> Down -> Right -> Down -> Right,30,Yes,6
+Matrix_3442,3x3,"(0, 0)","(2, 2)","[[7, 10, 5], [8, 3, 1], [4, 10, 6]]",Right -> Down -> Down -> Right -> Right -> Down,21,No,6
+Matrix_4681,5x5,"(0, 0)",unknown,"[[6, 10, 8, 5, 5], [5, 8, 5, 10, 5], [3, 5, 8, 4, 5], [1, 1, 5, 10, 9], [9, 5, 8, 1, 9]]",Right -> Right -> Right -> Right -> Right -> Down -> Down -> Right -> Right -> Right,47,No,10
+Matrix_8913,4x4,"(0, 0)","(3, 3)","[[2, 5, 2, 5], [5, 5, 3, 8], [3, 10, 10, 2], [8, 4, 4, 3]]",Right -> Down -> Down -> Right -> Right -> Down -> Right -> Down,33,Yes,8
+Matrix_8767,5x5,"(0, 0)",unknown,"[[7, 5, 4, 4, 10], [5, 3, 1, 2, 1], [5, 1, 4, 2, 2], [7, 1, 5, 2, 6], [2, 9, 4, 6, 3]]",Right -> Down -> Right -> Right -> Right -> Down -> Right -> Down -> Right -> Right,48,Yes,10
+Matrix_3282,3x3,"(0, 0)","(2, 2)","[[2, 5, 7], [1, 4, 8], [9, 3, 4]]",Right -> Right -> Down -> Down -> Right -> Right,21,Yes,6
+Matrix_9695,5x5,"(0, 0)",unknown,"[[1, 5, 6, 8, 2], [4, 10, 1, 10, 6], [7, 9, 6, 10, 5], [9, 9, 2, 7, 7], [7, 4, 2, 7, 10]]",Down -> Down -> Down -> Right -> Right -> Down -> Down -> Right -> Right -> Right,40,No,10
+Matrix_6017,3x3,"(0, 0)","(2, 2)","[[9, 8, 10], [3, 3, 4], [6, 1, 10]]",Right -> Right -> Down -> Down -> Right -> Down,0,No,6
+Matrix_6637,5x5,"(0, 0)",unknown,"[[7, 10, 6, 7, 8], [8, 4, 5, 1, 7], [6, 5, 4, 2, 7], [4, 2, 6, 4, 4], [1, 5, 7, 1, 9]]",Down -> Right -> Right -> Right -> Down -> Down -> Right -> Down -> Down -> Down,42,No,10
+Matrix_1136,5x5,"(0, 0)",unknown,"[[9, 5, 10, 6, 10], [7, 10, 5, 1, 10], [3, 6, 9, 2, 6], [6, 8, 6, 2, 10], [7, 7, 8, 8, 8]]",Right -> Right -> Right -> Down -> Down -> Down -> Right -> Right -> Right -> Down,25,No,10
+Matrix_4700,4x4,"(0, 0)","(3, 3)","[[7, 4, 4, 10], [9, 8, 7, 8], [6, 3, 8, 6], [4, 8, 7, 7]]",Right -> Right -> Down -> Right -> Down -> Down -> Down -> Right,29,No,8
+Matrix_8345,4x4,"(0, 0)","(3, 3)","[[8, 3, 6, 6], [4, 3, 3, 4], [8, 8, 1, 10], [6, 5, 2, 7]]",Right -> Down -> Right -> Right -> Right -> Right -> Right -> Down,27,Yes,8
+Matrix_7334,4x4,"(0, 0)","(3, 3)","[[9, 1, 2, 10], [9, 7, 3, 7], [10, 6, 1, 4], [3, 1, 2, 1]]",Right -> Down -> Down -> Down -> Down -> Down -> Down -> Right,31,No,8
+Matrix_4287,3x3,"(0, 0)","(2, 2)","[[4, 9, 3], [6, 8, 8], [1, 10, 8]]",Down -> Down -> Down -> Right -> Down -> Right,21,No,6
+Matrix_1081,5x5,"(0, 0)",unknown,"[[2, 9, 3, 10, 7], [6, 4, 9, 9, 6], [4, 7, 6, 2, 3], [1, 6, 7, 6, 2], [4, 4, 9, 6, 6]]",Down -> Down -> Right -> Right -> Right -> Right -> Down -> Down -> Down -> Down,40,Yes,10
+Matrix_7672,5x5,"(0, 0)",unknown,"[[10, 1, 7, 6, 6], [4, 3, 6, 5, 5], [7, 6, 8, 7, 3], [6, 4, 1, 9, 2], [8, 5, 10, 6, 5]]",Down -> Down -> Right -> Right -> Right -> Down -> Right -> Right -> Right -> Right,41,No,10
+Matrix_6381,3x3,"(0, 0)","(2, 2)","[[8, 6, 5], [1, 8, 7], [8, 8, 9]]",Down -> Down -> Down -> Down -> Down -> Down,23,No,6
+Matrix_8998,3x3,"(0, 0)","(2, 2)","[[1, 7, 3], [3, 9, 10], [10, 1, 5]]",Down -> Right -> Right -> Right -> Right -> Down,28,Yes,6
+Matrix_5214,3x3,"(0, 0)","(2, 2)","[[4, 2, 1], [6, 3, 7], [10, 8, 9]]",Down -> Down -> Right -> Right -> Down -> Down,22,No,6
+Matrix_9952,4x4,"(0, 0)","(3, 3)","[[9, 10, 1, 2], [8, 10, 9, 5], [4, 9, 2, 9], [9, 5, 4, 7]]",Right -> Right -> Down -> Right -> Down -> Down -> Right -> Right,0,No,8
+Matrix_1863,4x4,"(0, 0)","(3, 3)","[[4, 10, 10, 10], [6, 2, 2, 6], [10, 4, 9, 10], [5, 2, 4, 8]]",Right -> Down -> Down -> Down -> Right -> Right -> Right -> Right,40,No,8
+Matrix_7370,5x5,"(0, 0)",unknown,"[[9, 10, 10, 5, 7], [10, 3, 3, 7, 6], [7, 8, 3, 1, 10], [9, 10, 6, 5, 9], [8, 4, 3, 2, 6]]",Right -> Right -> Right -> Down -> Down -> Down -> Right -> Right -> Right -> Right,37,No,10
+Matrix_5895,4x4,"(0, 0)","(3, 3)","[[2, 6, 2, 6], [2, 3, 6, 9], [8, 6, 1, 2], [3, 10, 8, 5]]",Right -> Down -> Down -> Down -> Right -> Down -> Right -> Right,0,Yes,8
+Matrix_5766,5x5,"(0, 0)",unknown,"[[4, 1, 7, 8, 10], [2, 7, 2, 1, 10], [4, 3, 4, 9, 5], [3, 9, 6, 6, 9], [8, 10, 4, 5, 2]]",Down -> Down -> Down -> Down -> Right -> Right -> Down -> Down -> Right -> Down,0,No,10
+Matrix_4079,4x4,"(0, 0)","(3, 3)","[[8, 7, 8, 2], [2, 6, 8, 8], [4, 2, 6, 4], [8, 9, 3, 8]]",Right -> Down -> Right -> Right -> Down -> Down -> Down -> Right,40,Yes,8
+Matrix_8376,3x3,"(0, 0)","(2, 2)","[[10, 4, 6], [2, 1, 3], [6, 10, 8]]",Right -> Right -> Down -> Right -> Right -> Right,21,Yes,6
+Matrix_1219,4x4,"(0, 0)","(3, 3)","[[6, 9, 2, 2], [10, 1, 10, 2], [4, 9, 4, 8], [7, 1, 5, 9]]",Down -> Right -> Down -> Down -> Down -> Right -> Down -> Right,31,Yes,8
+Matrix_2383,3x3,"(0, 0)","(2, 2)","[[4, 7, 6], [1, 1, 1], [2, 4, 8]]",Down -> Down -> Down -> Right -> Right -> Right,24,Yes,6
+Matrix_5155,5x5,"(0, 0)",unknown,"[[9, 2, 7, 1, 6], [7, 9, 9, 9, 4], [6, 8, 4, 1, 5], [3, 7, 7, 1, 2], [4, 3, 2, 2, 8]]",Right -> Right -> Down -> Down -> Right -> Down -> Right -> Right -> Down -> Right,41,No,10
+Matrix_9427,4x4,"(0, 0)","(3, 3)","[[1, 3, 1, 1], [7, 6, 9, 9], [5, 2, 4, 1], [4, 7, 9, 10]]",Right -> Down -> Right -> Down -> Right -> Right -> Right -> Right,33,Yes,8
+Matrix_6304,3x3,"(0, 0)","(2, 2)","[[10, 4, 9], [8, 7, 3], [10, 5, 10]]",Right -> Down -> Right -> Right -> Down -> Right,29,Yes,6
+Matrix_9931,5x5,"(0, 0)",unknown,"[[10, 9, 4, 10, 8], [2, 3, 5, 1, 7], [3, 6, 10, 4, 4], [6, 9, 2, 9, 9], [3, 8, 9, 3, 3]]",Down -> Down -> Down -> Down -> Down -> Right -> Right -> Right -> Right -> Down,25,Yes,10
+Matrix_3068,5x5,"(0, 0)",unknown,"[[10, 2, 5, 7, 9], [6, 1, 6, 3, 7], [9, 4, 5, 9, 1], [8, 8, 5, 9, 10], [3, 7, 3, 6, 2]]",Right -> Down -> Right -> Down -> Down -> Down -> Down -> Down -> Right -> Down,44,No,10
+Matrix_5641,5x5,"(0, 0)",unknown,"[[7, 6, 4, 5, 7], [7, 4, 8, 5, 1], [1, 6, 6, 6, 4], [10, 3, 4, 8, 8], [4, 8, 7, 3, 5]]",Right -> Right -> Down -> Right -> Down -> Right -> Right -> Right -> Right -> Right,32,No,10
+Matrix_1876,5x5,"(0, 0)",unknown,"[[4, 7, 9, 8, 7], [7, 3, 4, 6, 4], [7, 3, 1, 10, 8], [4, 5, 2, 4, 6], [4, 9, 10, 6, 2]]",Right -> Right -> Down -> Down -> Right -> Down -> Right -> Right -> Right -> Right,30,No,10
+Matrix_4356,3x3,"(0, 0)","(2, 2)","[[9, 9, 3], [10, 2, 7], [9, 1, 1]]",Right -> Down -> Right -> Right -> Right -> Down,20,No,6
+Matrix_7429,4x4,"(0, 0)","(3, 3)","[[10, 4, 6, 4], [10, 1, 5, 7], [8, 10, 2, 6], [5, 9, 4, 6]]",Down -> Right -> Right -> Right -> Right -> Right -> Down -> Right,20,No,8
+Matrix_6968,4x4,"(0, 0)","(3, 3)","[[9, 10, 4, 7], [6, 3, 2, 8], [3, 9, 8, 5], [7, 5, 10, 8]]",Down -> Right -> Down -> Down -> Down -> Down -> Right -> Right,39,Yes,8
+Matrix_8492,3x3,"(0, 0)","(2, 2)","[[9, 8, 8], [9, 7, 5], [7, 2, 7]]",Down -> Down -> Right -> Right -> Right -> Right,15,Yes,6
+Matrix_8268,5x5,"(0, 0)",unknown,"[[7, 1, 3, 8, 9], [8, 3, 8, 6, 9], [6, 7, 7, 4, 2], [3, 8, 1, 4, 7], [6, 6, 3, 5, 7]]",Right -> Down -> Right -> Right -> Right -> Down -> Down -> Down -> Right -> Right,35,No,10
+Matrix_5892,3x3,"(0, 0)","(2, 2)","[[6, 7, 7], [2, 2, 1], [9, 1, 1]]",Down -> Down -> Right -> Right -> Down -> Right,24,No,6
+Matrix_5713,3x3,"(0, 0)","(2, 2)","[[8, 4, 7], [10, 4, 10], [2, 2, 2]]",Right -> Down -> Right -> Right -> Down -> Down,27,Yes,6
+Matrix_8732,5x5,"(0, 0)",unknown,"[[2, 3, 7, 4, 4], [2, 10, 8, 4, 8], [8, 5, 3, 6, 2], [4, 1, 10, 5, 4], [8, 5, 6, 7, 3]]",Right -> Down -> Down -> Right -> Right -> Right -> Right -> Right -> Right -> Right,42,Yes,10
+Matrix_2602,4x4,"(0, 0)","(3, 3)","[[8, 6, 1, 3], [7, 4, 10, 2], [6, 9, 4, 3], [1, 8, 10, 4]]",Right -> Right -> Down -> Down -> Right -> Right -> Down -> Right,20,Yes,8
+Matrix_4624,3x3,"(0, 0)","(2, 2)","[[8, 6, 7], [9, 8, 5], [6, 7, 1]]",Right -> Down -> Down -> Down -> Down -> Right,16,No,6
+Matrix_7772,4x4,"(0, 0)","(3, 3)","[[8, 1, 1, 2], [5, 6, 6, 4], [10, 9, 9, 7], [4, 7, 2, 6]]",Down -> Right -> Down -> Down -> Right -> Right -> Right -> Down,34,No,8
+Matrix_7867,3x3,"(0, 0)","(2, 2)","[[1, 5, 10], [2, 6, 9], [9, 8, 1]]",Right -> Down -> Down -> Right -> Right -> Right,15,Yes,6
+Matrix_9952,5x5,"(0, 0)",unknown,"[[7, 6, 3, 1, 1], [5, 3, 7, 3, 5], [6, 3, 7, 2, 7], [2, 6, 2, 9, 4], [6, 3, 7, 5, 7]]",Down -> Down -> Right -> Right -> Down -> Down -> Down -> Right -> Right -> Right,44,Yes,10
+Matrix_4262,5x5,"(0, 0)",unknown,"[[7, 10, 6, 4, 7], [4, 6, 2, 5, 1], [7, 2, 7, 7, 8], [9, 10, 6, 6, 2], [4, 4, 5, 5, 10]]",Right -> Right -> Down -> Down -> Right -> Down -> Down -> Down -> Down -> Right,31,Yes,10
+Matrix_7293,5x5,"(0, 0)",unknown,"[[2, 8, 4, 1, 7], [5, 4, 2, 2, 10], [10, 3, 2, 8, 4], [1, 5, 9, 5, 8], [8, 1, 7, 5, 8]]",Down -> Down -> Right -> Down -> Right -> Right -> Right -> Down -> Down -> Down,32,No,10
+Matrix_7166,5x5,"(0, 0)",unknown,"[[6, 8, 4, 1, 7], [10, 4, 6, 4, 1], [10, 10, 1, 9, 10], [1, 4, 10, 9, 7], [7, 8, 2, 6, 6]]",Right -> Right -> Right -> Right -> Right -> Right -> Right -> Right -> Down -> Right,50,Yes,10
+Matrix_2287,5x5,"(0, 0)",unknown,"[[4, 3, 2, 8, 4], [1, 2, 5, 10, 8], [7, 9, 4, 4, 9], [8, 9, 6, 6, 6], [2, 4, 9, 9, 8]]",Right -> Right -> Down -> Right -> Down -> Down -> Down -> Down -> Right -> Down,49,Yes,10
+Matrix_7589,5x5,"(0, 0)",unknown,"[[5, 9, 5, 7, 2], [5, 5, 10, 3, 5], [6, 5, 10, 8, 7], [2, 4, 6, 9, 4], [7, 6, 10, 9, 5]]",Right -> Right -> Down -> Right -> Right -> Down -> Right -> Right -> Down -> Right,31,No,10
+Matrix_5826,4x4,"(0, 0)","(3, 3)","[[5, 6, 7, 9], [4, 1, 10, 4], [5, 7, 1, 2], [8, 8, 5, 9]]",Right -> Down -> Down -> Right -> Down -> Right -> Right -> Right,39,No,8
+Matrix_2873,5x5,"(0, 0)",unknown,"[[5, 8, 6, 5, 2], [8, 10, 3, 4, 9], [4, 10, 1, 9, 7], [1, 3, 7, 4, 2], [10, 9, 9, 2, 1]]",Down -> Down -> Right -> Right -> Down -> Down -> Right -> Right -> Down -> Down,35,No,10
+Matrix_9011,5x5,"(0, 0)",unknown,"[[1, 10, 7, 5, 5], [8, 8, 8, 10, 10], [10, 1, 6, 2, 8], [6, 8, 5, 8, 6], [5, 2, 9, 10, 8]]",Right -> Right -> Down -> Down -> Right -> Down -> Down -> Right -> Down -> Right,30,No,10
+Matrix_5350,3x3,"(0, 0)","(2, 2)","[[4, 2, 8], [3, 6, 1], [9, 10, 1]]",Down -> Right -> Down -> Right -> Right -> Right,25,No,6
+Matrix_8565,5x5,"(0, 0)",unknown,"[[2, 2, 3, 8, 5], [6, 8, 8, 5, 9], [5, 1, 9, 4, 3], [9, 6, 3, 6, 9], [6, 8, 7, 3, 2]]",Right -> Right -> Right -> Down -> Down -> Down -> Down -> Down -> Down -> Down,40,Yes,10
+Matrix_2590,5x5,"(0, 0)",unknown,"[[2, 9, 10, 2, 7], [10, 8, 8, 4, 1], [10, 10, 5, 10, 5], [7, 10, 10, 3, 3], [5, 8, 7, 8, 8]]",Right -> Right -> Down -> Right -> Down -> Down -> Down -> Down -> Down -> Right,47,No,10
+Matrix_4396,3x3,"(0, 0)","(2, 2)","[[4, 3, 5], [9, 4, 5], [3, 2, 7]]",Down -> Right -> Right -> Right -> Down -> Down,0,Yes,6
+Matrix_1552,3x3,"(0, 0)","(2, 2)","[[6, 1, 2], [10, 7, 5], [4, 9, 3]]",Right -> Down -> Right -> Right -> Down -> Down,16,Yes,6
+Matrix_2313,3x3,"(0, 0)","(2, 2)","[[9, 2, 4], [2, 6, 7], [3, 5, 9]]",Down -> Down -> Right -> Right -> Right -> Down,17,No,6
+Matrix_8415,5x5,"(0, 0)",unknown,"[[1, 6, 6, 2, 5], [3, 4, 1, 5, 2], [2, 9, 5, 2, 8], [1, 3, 9, 1, 10], [5, 8, 7, 1, 3]]",Down -> Right -> Down -> Down -> Right -> Down -> Down -> Right -> Right -> Right,28,Yes,10
+Matrix_8677,5x5,"(0, 0)",unknown,"[[1, 2, 3, 5, 9], [2, 7, 9, 1, 3], [10, 4, 5, 6, 5], [2, 2, 10, 4, 4], [8, 5, 9, 4, 8]]",Right -> Right -> Down -> Down -> Right -> Right -> Down -> Down -> Right -> Right,39,No,10
+Matrix_2608,3x3,"(0, 0)","(2, 2)","[[5, 8, 2], [6, 8, 4], [9, 1, 7]]",Down -> Down -> Down -> Right -> Down -> Down,19,No,6
+Matrix_1388,5x5,"(0, 0)",unknown,"[[4, 1, 4, 2, 5], [8, 5, 5, 2, 8], [5, 2, 2, 2, 6], [2, 1, 4, 6, 10], [10, 9, 9, 6, 3]]",Right -> Right -> Down -> Right -> Right -> Right -> Down -> Down -> Down -> Down,30,Yes,10
+Matrix_2356,3x3,"(0, 0)","(2, 2)","[[5, 5, 4], [5, 1, 5], [6, 1, 10]]",Right -> Down -> Down -> Right -> Down -> Right,29,No,6
+Matrix_1023,3x3,"(0, 0)","(2, 2)","[[9, 7, 4], [9, 9, 4], [3, 2, 1]]",Down -> Right -> Right -> Right -> Down -> Down,19,Yes,6
+Matrix_4385,5x5,"(0, 0)",unknown,"[[4, 1, 9, 7, 2], [5, 5, 10, 4, 10], [9, 8, 3, 3, 3], [4, 4, 4, 10, 7], [4, 7, 6, 10, 9]]",Down -> Right -> Down -> Down -> Down -> Down -> Down -> Down -> Right -> Right,41,No,10
+Matrix_9267,4x4,"(0, 0)","(3, 3)","[[3, 5, 1, 5], [10, 4, 9, 9], [7, 1, 3, 5], [4, 9, 3, 9]]",Right -> Down -> Down -> Down -> Down -> Right -> Right -> Down,38,No,8
+Matrix_4883,3x3,"(0, 0)","(2, 2)","[[3, 5, 3], [3, 5, 10], [4, 2, 1]]",Right -> Down -> Right -> Down -> Right -> Right,25,No,6
+Matrix_2378,4x4,"(0, 0)","(3, 3)","[[7, 5, 3, 2], [9, 4, 1, 1], [10, 8, 10, 2], [2, 2, 10, 9]]",unknown,34,Yes,8
+Matrix_4485,5x5,"(0, 0)",unknown,"[[5, 1, 7, 1, 1], [7, 9, 2, 8, 6], [3, 9, 1, 5, 8], [1, 3, 9, 5, 3], [9, 10, 1, 7, 3]]",Down -> Down -> Down -> Down -> Right -> Down -> Down -> Right -> Right -> Right,43,Yes,10
+Matrix_8338,3x3,"(0, 0)","(2, 2)","[[2, 4, 1], [10, 3, 7], [1, 9, 8]]",Down -> Right -> Down -> Down -> Right -> Down,20,No,6
+Matrix_6819,3x3,"(0, 0)","(2, 2)","[[3, 1, 7], [4, 8, 3], [7, 6, 9]]",Down -> Right -> Down -> Right -> Right -> Right,16,Yes,6
+Matrix_2097,4x4,"(0, 0)","(3, 3)","[[1, 1, 8, 1], [2, 3, 4, 5], [2, 7, 1, 8], [10, 4, 4, 8]]",Right -> Right -> Down -> Right -> Right -> Right -> Right -> Right,25,Yes,8
+Matrix_7628,4x4,"(0, 0)","(3, 3)","[[5, 2, 8, 7], [2, 8, 1, 3], [1, 9, 8, 3], [9, 6, 6, 5]]",Down -> Right -> Down -> Down -> Down -> Down -> Right -> Right,39,Yes,8
+Matrix_3463,5x5,"(0, 0)",unknown,"[[7, 2, 2, 4, 6], [1, 3, 6, 4, 4], [5, 4, 1, 6, 2], [10, 1, 4, 2, 7], [3, 2, 8, 10, 3]]",Down -> Right -> Right -> Right -> Right -> Down -> Down -> Down -> Down -> Right,33,Yes,10
+Matrix_1438,5x5,"(0, 0)",unknown,"[[9, 5, 6, 5, 5], [6, 5, 9, 2, 8], [7, 5, 6, 4, 9], [2, 2, 6, 5, 7], [4, 6, 9, 9, 10]]",Down -> unknown -> Right -> Right -> Right,48,Yes,10
+Matrix_6079,5x5,"(0, 0)",unknown,"[[10, 10, 6, 10, 5], [6, 9, 10, 5, 6], [6, 7, 1, 6, 1], [5, 10, 8, 5, 6], [4, 3, 9, 10, 9]]",Right -> Right -> Down -> Right -> Right -> Down -> Right -> Right -> Down -> Down,36,Yes,10
+Matrix_2324,3x3,"(0, 0)","(2, 2)","[[2, 5, 3], [7, 9, 2], [2, 5, 4]]",Right -> Right -> Right -> Down -> Right -> Down,29,No,6
+Matrix_1554,5x5,"(0, 0)",unknown,"[[9, 8, 4, 1, 8], [8, 9, 6, 2, 2], [10, 8, 5, 9, 5], [5, 10, 4, 7, 4], [3, 5, 8, 9, 3]]",Down -> Down -> Right -> Right -> Down -> Down -> Right -> Down -> Down -> Down,50,No,10
+Matrix_2509,3x3,"(0, 0)","(2, 2)","[[5, 10, 4], [6, 10, 9], [1, 10, 2]]",Right -> Right -> Down -> Down -> Right -> Right,28,No,6
+Matrix_7331,4x4,"(0, 0)","(3, 3)","[[9, 7, 2, 10], [8, 6, 6, 10], [1, 6, 5, 4], [8, 5, 5, 4]]",Down -> Down -> Down -> Right -> Down -> Right -> Right -> Right,23,No,8
+Matrix_7729,3x3,"(0, 0)","(2, 2)","[[7, 1, 4], [2, 8, 7], [5, 10, 2]]",Right -> Right -> Right -> Right -> Right -> Right,16,No,6
+Matrix_8613,5x5,"(0, 0)",unknown,"[[10, 9, 6, 8, 6], [7, 6, 5, 3, 2], [3, 3, 1, 5, 6], [5, 2, 5, 6, 5], [1, 5, 9, 1, 6]]",Right -> Down -> Right -> Down -> Right -> Down -> Down -> Right -> Right -> Down,36,No,10
+Matrix_2214,5x5,"(0, 0)",unknown,"[[3, 6, 8, 10, 6], [2, 6, 6, 5, 10], [1, 8, 8, 10, 5], [7, 2, 4, 9, 9], [3, 7, 2, 10, 4]]",Down -> Down -> Down -> Right -> Down -> Right -> Right -> Right -> Right -> Down,0,No,10
+Matrix_3375,3x3,unknown,"(2, 2)","[[7, 1, 10], [8, 5, 1], [10, 4, 10]]",Down -> Down -> Right -> Right -> Right -> Right,20,No,6
+Matrix_3830,3x3,"(0, 0)","(2, 2)","[[2, 6, 6], [7, 10, 7], [10, 9, 5]]",Right -> Right -> Right -> Right -> Down -> Down,22,No,6
+Matrix_9892,5x5,"(0, 0)",unknown,"[[6, 8, 6, 8, 1], [10, 2, 8, 6, 1], [3, 9, 8, 9, 5], [10, 2, 5, 9, 9], [3, 3, 9, 3, 2]]",Right -> Down -> Down -> Right -> Down -> Right -> Right -> Right -> Right -> Right,31,Yes,10
+Matrix_4288,4x4,"(0, 0)","(3, 3)","[[4, 7, 3, 2], [6, 6, 5, 7], [10, 1, 5, 10], [10, 6, 6, 7]]",Down -> Right -> Down -> Down -> Down -> Right -> Down -> Right,22,Yes,8
+Matrix_2673,4x4,"(0, 0)","(3, 3)","[[2, 5, 6, 9], [2, 10, 4, 5], [1, 7, 10, 6], [2, 3, 7, 4]]",Right -> Right -> Down -> Down -> Down -> Down -> Down -> Right,20,No,8
+Matrix_3670,4x4,"(0, 0)","(3, 3)","[[1, 6, 7, 3], [5, 5, 1, 2], [6, 10, 3, 9], [5, 9, 7, 9]]",Right -> Right -> Right -> Right -> Right -> Down -> Right -> Right,39,Yes,8
+Matrix_3216,5x5,"(0, 0)",unknown,"[[6, 9, 7, 1, 5], [3, 9, 1, 6, 6], [8, 3, 9, 9, 7], [8, 8, 2, 6, 3], [9, 3, 6, 10, 6]]",Right -> Down -> Down -> Right -> Right -> Down -> Right -> Down -> Down -> Right,48,Yes,10
+Matrix_4583,5x5,"(0, 0)",unknown,"[[4, 8, 8, 10, 10], [2, 1, 3, 9, 3], [1, 4, 10, 2, 8], [9, 5, 3, 1, 4], [5, 4, 3, 9, 8]]",Right -> Right -> Right -> Down -> Down -> Down -> Down -> Right -> Down -> Right,45,Yes,10
+Matrix_4239,5x5,"(0, 0)",unknown,"[[3, 8, 6, 3, 4], [7, 5, 5, 2, 1], [9, 5, 9, 9, 9], [5, 7, 3, 8, 3], [4, 1, 9, 8, 8]]",Right -> Right -> Down -> Down -> Down -> Down -> Right -> Right -> Down -> Right,39,No,10
+Matrix_7549,5x5,"(0, 0)",unknown,"[[6, 6, 3, 5, 7], [1, 6, 6, 5, 10], [8, 9, 6, 7, 10], [4, 5, 10, 9, 2], [7, 3, 4, 7, 1]]",Right -> Down -> Down -> Right -> Right -> Down -> Down -> Right -> Down -> Right,45,Yes,10
+Matrix_7813,4x4,"(0, 0)","(3, 3)","[[3, 3, 10, 1], [3, 5, 3, 4], [4, 6, 1, 10], [8, 6, 10, 10]]",Down -> Down -> Right -> Down -> Down -> Down -> Right -> Down,31,Yes,8
+Matrix_2565,5x5,"(0, 0)",unknown,"[[5, 1, 6, 8, 1], [6, 8, 7, 10, 5], [2, 4, 1, 3, 2], [8, 3, 7, 7, 1], [1, 6, 1, 10, 3]]",Right -> Right -> Down -> Down -> Down -> Down -> Down -> Right -> Down -> Right,33,No,10
+Matrix_8816,3x3,"(0, 0)","(2, 2)","[[2, 4, 1], [4, 4, 3], [2, 5, 8]]",Down -> Right -> Right -> Right -> Down -> Down,27,Yes,6
+Matrix_2290,5x5,"(0, 0)",unknown,"[[2, 9, 3, 8, 8], [2, 7, 2, 4, 1], [8, 10, 2, 4, 7], [9, 1, 6, 9, 8], [9, 2, 7, 9, 1]]",Right -> Right -> Down -> Down -> Down -> Down -> Right -> Right -> Right -> Right,47,Yes,10
+Matrix_6770,5x5,"(0, 0)",unknown,"[[10, 8, 5, 9, 7], [2, 2, 3, 8, 3], [9, 3, 3, 9, 7], [8, 5, 8, 8, 8], [1, 2, 9, 4, 3]]",unknown,25,No,10
+Matrix_3018,5x5,"(0, 0)",unknown,"[[7, 2, 8, 2, 8], [9, 7, 8, 2, 1], [9, 7, 5, 4, 7], [2, 1, 3, 7, 2], [5, 9, 10, 6, 5]]",Right -> Right -> Right -> Down -> Down -> Right -> Right -> Down -> Down -> Down,29,Yes,10
+Matrix_3625,3x3,"(0, 0)","(2, 2)","[[1, 5, 5], [4, 9, 2], [5, 7, 9]]",Down -> Right -> Right -> Right -> Right -> Right,0,Yes,6
+Matrix_5309,3x3,"(0, 0)","(2, 2)","[[6, 10, 10], [3, 8, 1], [9, 5, 9]]",Right -> Right -> Right -> Down -> Right -> Down,0,No,6
+Matrix_9754,3x3,"(0, 0)","(2, 2)","[[2, 6, 3], [6, 4, 5], [5, 4, 8]]",Down -> Right -> Down -> Right -> Right -> Right,27,No,6
+Matrix_9603,5x5,"(0, 0)",unknown,"[[6, 4, 8, 2, 6], [3, 5, 4, 10, 6], [4, 5, 3, 3, 6], [6, 8, 9, 1, 10], [4, 1, 10, 5, 5]]",Down -> Down -> Right -> Right -> Down -> Right -> Down -> Down -> Down -> Down,48,No,10
+Matrix_1942,5x5,"(0, 0)",unknown,"[[3, 9, 5, 5, 1], [1, 6, 6, 9, 9], [2, 5, 1, 5, 6], [7, 4, 9, 6, 4], [1, 3, 9, 2, 8]]",Down -> Down -> Right -> Right -> Right -> Down -> Down -> Right -> Down -> Down,42,Yes,10
+Matrix_8508,5x5,"(0, 0)",unknown,"[[7, 7, 2, 8, 9], [6, 2, 4, 6, 1], [9, 3, 4, 2, 6], [6, 6, 7, 1, 8], [6, 6, 10, 1, 8]]",unknown,30,Yes,10
+Matrix_5344,3x3,"(0, 0)","(2, 2)","[[9, 4, 5], [4, 10, 1], [1, 3, 8]]",Right -> Down -> Down -> Right -> Right -> Down,15,No,6
+Matrix_6521,4x4,"(0, 0)","(3, 3)","[[9, 3, 5, 2], [2, 8, 5, 1], [5, 10, 6, 6], [3, 7, 10, 1]]",Right -> Down -> Down -> Down -> Down -> Right -> Right -> Right,24,Yes,8
+Matrix_4042,5x5,"(0, 0)",unknown,"[[3, 6, 5, 10, 4], [1, 10, 7, 2, 10], [5, 5, 4, 7, 1], [4, 1, 7, 7, 9], [4, 9, 9, 3, 8]]",Down -> unknown -> Down -> Down -> Right,39,No,10
+Matrix_3630,3x3,"(0, 0)","(2, 2)","[[5, 6, 9], [1, 6, 10], [5, 1, 10]]",Right -> Right -> Right -> Down -> Right -> Right,19,Yes,6
+Matrix_4762,3x3,"(0, 0)","(2, 2)","[[2, 10, 7], [7, 5, 1], [5, 9, 5]]",unknown,15,Yes,6
+Matrix_4048,3x3,"(0, 0)","(2, 2)","[[5, 8, 6], [7, 2, 10], [8, 4, 5]]",Down -> Down -> Down -> Down -> Down -> Down,16,No,6
+Matrix_7087,3x3,"(0, 0)","(2, 2)",unknown,Right -> Right -> Down -> Down -> Right -> Right,0,Yes,6
+Matrix_1738,5x5,"(0, 0)",unknown,"[[9, 3, 9, 8, 7], [3, 3, 8, 7, 1], [10, 6, 9, 10, 6], [6, 7, 4, 4, 9], [3, 8, 5, 5, 4]]",Right -> Right -> Right -> Down -> Right -> Down -> Down -> Down -> Right -> Right,49,No,10
+Matrix_8625,3x3,"(0, 0)","(2, 2)","[[2, 4, 7], [7, 9, 4], [9, 10, 1]]",Down -> Down -> Down -> Down -> Down -> Down,25,Yes,6
+Matrix_6115,5x5,"(0, 0)",unknown,"[[9, 2, 9, 5, 3], [6, 5, 2, 9, 8], [6, 10, 5, 9, 10], [2, 6, 3, 10, 9], [3, 3, 3, 2, 3]]",Down -> Down -> Right -> Down -> Down -> Down -> Down -> Down -> Right -> Right,44,Yes,10
+Matrix_2945,3x3,"(0, 0)","(2, 2)","[[3, 4, 8], [3, 1, 10], [3, 1, 9]]",Down -> Right -> Right -> Down -> Down -> Down,0,Yes,6
+Matrix_6114,4x4,"(0, 0)",unknown,"[[9, 6, 10, 6], [7, 1, 2, 8], [7, 5, 3, 4], [1, 4, 1, 8]]",Right -> Down -> Right -> Right -> Down -> Right -> Down -> Down,62,Yes,8
+Matrix_4250,3x3,"(0, 0)","(2, 2)","[[8, 7, 3], [1, 5, 9], [9, 1, 2]]",Down -> Down -> Right -> Right -> Right -> Down,30,Yes,6
+Matrix_9124,5x5,"(0, 0)",unknown,"[[4, 2, 7, 1, 3], [4, 6, 6, 7, 8], [2, 4, 10, 6, 3], [2, 3, 2, 10, 6], [2, 4, 6, 2, 2]]",Down -> Down -> Right -> Right -> Down -> Right -> Right -> Down -> Down -> Down,38,No,10
+Matrix_2917,4x4,"(0, 0)","(3, 3)","[[9, 8, 4, 5], [2, 9, 8, 2], [8, 5, 3, 5], [10, 5, 4, 10]]",Right -> Right -> Right -> Right -> Down -> Right -> Right -> Right,31,No,8
+Matrix_9358,4x4,"(0, 0)","(3, 3)","[[10, 8, 4, 10], [2, 5, 8, 1], [5, 7, 9, 5], [1, 7, 7, 9]]",Right -> Right -> Right -> Down -> Right -> Right -> Down -> Right,36,No,8
+Matrix_2022,4x4,"(0, 0)","(3, 3)","[[4, 10, 2, 3], [2, 1, 9, 1], [3, 5, 4, 10], [3, 7, 8, 2]]",Down -> Down -> Right -> Right -> Down -> Down -> Right -> Right,23,Yes,8
+Matrix_3542,4x4,"(0, 0)","(3, 3)","[[4, 8, 6, 6], [5, 10, 10, 2], [2, 10, 9, 6], [10, 6, 4, 3]]",Right -> Down -> Right -> Down -> Right -> Right -> Right -> Down,20,No,8
+Matrix_4869,5x5,"(0, 0)",unknown,"[[10, 3, 8, 2, 10], [1, 5, 6, 7, 3], [10, 3, 5, 6, 5], [1, 1, 1, 5, 3], [9, 4, 5, 5, 2]]",Down -> Right -> unknown -> Right -> Right,48,No,10
+Matrix_1671,3x3,"(0, 0)","(2, 2)","[[5, 5, 7], [3, 3, 1], [7, 10, 6]]",Down -> Right -> Right -> Down -> Down -> Right,0,Yes,6
+Matrix_1026,3x3,"(0, 0)","(2, 2)","[[3, 1, 9], [10, 9, 6], [6, 2, 9]]",Right -> Down -> Down -> Down -> Right -> Right,0,Yes,56
+Matrix_7367,4x4,unknown,"(3, 3)","[[4, 10, 8, 4], [7, 1, 5, 5], [10, 8, 9, 10], [5, 6, 5, 9]]",Down -> unknown -> Down,27,Yes,8
+Matrix_4564,5x5,"(0, 0)",unknown,"[[9, 1, 8, 7, 6], [9, 1, 5, 5, 1], [2, 2, 4, 1, 3], [8, 4, 7, 5, 6], [3, 8, 9, 1, 3]]",Down -> Right -> Right -> Down -> Down -> Right -> Down -> Right -> Right -> Right,29,No,10
+Matrix_9577,4x4,"(0, 0)","(3, 3)","[[5, 5, 5, 2], [3, 1, 1, 5], [8, 4, 7, 4], [2, 9, 3, 6]]",Down -> Right -> Down -> Right -> Down -> Down -> Down -> Right,24,No,8
+Matrix_4514,3x3,"(0, 0)","(2, 2)","[[5, 5, 8], [1, 1, 1], [8, 10, 1]]",Right -> Down -> Right -> Down -> Down -> Right,18,No,6
+Matrix_8024,3x3,"(0, 0)","(2, 2)","[[8, 8, 1], [1, 10, 1], [9, 7, 5]]",Right -> Right -> Down -> Down -> Down -> Right,22,Yes,6
+Matrix_5976,4x4,"(0, 0)","(3, 3)","[[6, 9, 1, 7], [4, 1, 2, 1], [5, 10, 10, 9], [7, 1, 5, 9]]",Down -> Right -> Right -> Down -> Down -> Right -> Down -> Right,29,Yes,8
+Matrix_5808,3x3,"(0, 0)","(2, 2)","[[9, 9, 1], [2, 9, 5], [8, 7, 6]]",Right -> Right -> Right -> Right -> Down -> Down,20,No,6
+Matrix_8304,4x4,"(0, 0)",unknown,"[[9, 3, 10, 4], [2, 4, 7, 8], [2, 1, 7, 9], [2, 2, 6, 5]]",Right -> Right -> Right -> Down -> Down -> Down -> Down -> Down,32,No,8
+Matrix_8936,3x3,"(0, 0)","(2, 2)","[[9, 7, 7], [2, 10, 8], [10, 8, 1]]",Down -> Right -> Right -> Down -> Right -> Right,21,No,6
+Matrix_6432,4x4,"(0, 0)","(3, 3)","[[2, 9, 8, 5], [5, 9, 4, 5], [8, 6, 1, 2], [9, 9, 4, 7]]",Down -> Right -> Right -> Right -> Right -> Down -> Right -> Right,30,No,8
+Matrix_3042,5x5,"(0, 0)",unknown,"[[10, 3, 8, 5, 7], [3, 5, 8, 10, 10], [7, 4, 6, 2, 5], [2, 2, 10, 3, 5], [7, 1, 3, 2, 8]]",Right -> Down -> Down -> Down -> Right -> Right -> Down -> Down -> Right -> Down,47,No,10
+Matrix_1389,5x5,"(0, 0)",unknown,"[[1, 8, 9, 4, 6], [2, 6, 6, 7, 8], [7, 5, 2, 8, 10], [2, 4, 9, 10, 7], [1, 8, 9, 9, 9]]",Right -> Down -> Right -> Down -> Right -> Right -> Down -> Down -> Right -> Down,33,No,10
+Matrix_1497,3x3,"(0, 0)","(2, 2)","[[6, 6, 9], [4, 1, 9], [7, 2, 9]]",Down -> Down -> Down -> Down -> Right -> Down,24,No,6
+Matrix_1287,5x5,"(0, 0)",unknown,"[[5, 1, 3, 2, 4], [4, 3, 4, 3, 4], [5, 10, 5, 5, 4], [4, 4, 4, 3, 9], [1, 1, 5, 9, 7]]",Down -> unknown -> Right -> Down -> Right,37,No,10
+Matrix_8132,3x3,"(0, 0)","(2, 2)","[[3, 3, 7], [2, 10, 2], [5, 9, 4]]",Down -> Down -> Right -> Right -> Down -> Down,24,Yes,6
